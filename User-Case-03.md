@@ -22,4 +22,5 @@ Flow:
 
 3.	System show filtered records on main screen  
 
-Exceptions:	1.	If there is no event that matches the filter, then show “Result not found”
+Exceptions:	
+1.	If there is no event that matches the filter, then show “Result not found”
