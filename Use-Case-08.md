@@ -13,6 +13,7 @@ Precondition:	Must have mood events that match filter results showing on the map
 Postcondition:	Participant can see the details of a mood event  
 
 Flow:	  
+
 1.	System open on main page that displays the mood events of the participant and the mood events from the users the participant is following  
 
 2.	Optional: add filter   
