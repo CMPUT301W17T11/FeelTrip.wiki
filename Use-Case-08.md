@@ -22,6 +22,8 @@ Flow:
 
 3.	System open the map screen showing filtered (if any) records on the map  
 
+4.	Optional: add filter and System update map screen
+
 4.	Participant selects a mood event from the ones shown  
 
 5.	System open the details of the mood event  
