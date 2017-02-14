@@ -1,8 +1,3 @@
-Welcome to the FeelTrip wiki!
-
-//offline behavior: add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
-//filter: recent week, emotion, keyword
-
 ### [Main Activity]
 Word Search, drop down menu for filter, show filter choice, go to map view <br>
 Create post <br>
@@ -37,11 +32,6 @@ Login<br>
 map of the mood events (showing their emotional states) from my/following filtered mood history list (that have locations) <br>
 map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location (default, happens all the time) <br>
 
-
-
-***
-
-***
-
-***
-* * * * 
+remarks: <br>
+//offline behavior: add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity. <br>
+//filter: recent week, emotion, keyword
