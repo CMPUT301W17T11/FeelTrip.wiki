@@ -12,7 +12,9 @@ Precondition:	Participant must have an existing mood event and select an event t
 
 Postcondition:	The details of the mood event will be changed   
 
-Flow:	1.	System open on main page showing mood events of the participant and of events from users followed  
+Flow:  
+
+1.	System open on main page showing mood events of the participant and of events from users followed  
 
 2.	Participant navigates to their profile page   
 
@@ -27,6 +29,7 @@ Flow:	1.	System open on main page showing mood events of the participant and of 
 7.	System go back to the main page  
 
 Exceptions:  
+
 1.	If the participant does not have an existing event, then they cannot edit one.  
 
 2.	If the picture is too large, throw an error  
