@@ -14,7 +14,7 @@ Postcondition:	On success, filtered record will be shown on the participant’s 
 
 Flow:	
 
-1.	System open on main page (person profile page) shows mood records of participant and users followed  
+1.	System open on main page shows mood records of participant and users followed  
 
 2.	Optional: participant type in search keyword for mood  
 
