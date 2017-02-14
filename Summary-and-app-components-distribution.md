@@ -12,8 +12,8 @@ Delete (swipe)  <br>
 Type mood detail (max 20char) <br>
 Inert picture (max 65536 bytes) <br>
 Add current location <br>
- social situation { alone, with one other person, with two to several people, or with a crowd.} <br>
-emotional states { at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise. } <br>
+ social situation { alone, with one other person, with two to several people, or with a crowd } <br>
+emotional states { anger, confusion, disgust, fear, happiness, sadness, shame, and surprise } <br>
 optional trigger <-?? <br>
 consistent emoticons and colors to depict and distinguish the emotional states in any view. <-?? <br>
 
