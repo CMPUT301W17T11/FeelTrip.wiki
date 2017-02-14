@@ -23,5 +23,3 @@ Flow:
 4.	System deletes the record   
 
 Exceptions:	  
-
-1.	If the mood event is a new event and not pre-existing, then the delete button will cancel the creation of the mood event
