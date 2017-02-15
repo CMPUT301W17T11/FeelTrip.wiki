@@ -9,6 +9,6 @@ UI Mockup:
 
 ###Profile Screen
 ![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/ProfileScreen.png)  
-To delete swipe right
+###To delete swipe right
 ![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/ProfileScreenSwipe.png)
 
