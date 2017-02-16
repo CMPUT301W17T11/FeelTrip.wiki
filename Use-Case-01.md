@@ -16,11 +16,9 @@ Flow:
   
 1)	System open the create mood page  
 
-2)	User input details for mood  
+2)	Participant inputs details for mood  
 
-3)	System stores the entry if valid (non-empty)  
-
-4)	System go back to the main page  
+3)	System stores the entry if valid (non-empty)   
 
 Exceptions:	  
 
@@ -40,11 +38,10 @@ Postcondition:	On success,the chosen emotional state will be stored in the mood 
 
 Flow:	
   
-1)	Participant choose emotional state menu
+1)	Participant chooses an emotion from the emotional state drop down menu
 
-2)      System show a list of emotional state
+2)      System updates the mood event with the added emotion
 
-3)      Participant choose one emotional state from the list
 Exceptions:	  
 
 ###Use Case:	01.03.01 
@@ -63,13 +60,13 @@ Postcondition:	On success,corresponding emoticon and color will be added to the 
 
 Flow:	
   
-1)	Participant choose an emotion option
+1)	Participant adds an emotion to the mood event
  
 2)      System references emoticon corresponding to the chosen emotion
 
 3)      System references color corresponding to the chosen emoticon
 
-4)      System add the emoticon and color to the mood event
+4)      System adds the emoticon and color to the mood event
  
 Exceptions:	  
 
