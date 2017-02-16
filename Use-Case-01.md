@@ -46,3 +46,29 @@ Flow:
 
 3)      Participant choose one emotional state from the list
 Exceptions:	  
+
+###Use Case:	01.03.01 
+
+Name:	Show emoticons and color
+
+Participating actor:	Participant  
+
+Goal:	Add emoticon and corresponding color to the mood event
+
+Trigger:	Participant choose a emotion option
+
+Precondition:	Participant is on the create mood page
+
+Postcondition:	On success,corresponding emoticon and color will be added to the mood event
+
+Flow:	
+  
+1)	Participant choose an emotion option
+ 
+2)      System references emoticon corresponding to the chosen emotion
+
+3)      System references color corresponding to the chosen emoticon
+
+4)      System add the emoticon and color to the mood event
+ 
+Exceptions:	  
