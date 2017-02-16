@@ -10,7 +10,7 @@ Delete (swipe)  <br>
 
 ### [Post a mood]
 Type mood detail (max 20char) <br>
-Inert picture (max 65536 bytes) <br>
+Insert picture (max 65536 bytes) <br>
 Add current location <br>
  social situation { alone, with one other person, with two to several people, or with a crowd } <br>
 emotional states { anger, confusion, disgust, fear, happiness, sadness, shame, and surprise } <br>
@@ -23,12 +23,12 @@ Edit (tap) <br>
 Delete (swipe) <br>
 
 
-### [login]
+### [Login]
 Create account, unique username <br>
 Login<br>
 (pw encryption, security ? <br>
 
-### [map view]
+### [Map View]
 map of the mood events (showing their emotional states) from my/following filtered mood history list (that have locations) <br>
 map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location (default, happens all the time) <br>
 
