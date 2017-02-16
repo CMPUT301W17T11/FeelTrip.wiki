@@ -78,7 +78,7 @@ Flow:
 
 4) Participant adds a photo to their mood event
 
-5) System stores the entry if valid (Photo is at or under the byte size limit
+5) System stores the entry if valid (Photo is at or under the byte size limit)
 
 Exceptions:
 
