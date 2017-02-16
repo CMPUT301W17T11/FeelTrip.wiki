@@ -58,7 +58,7 @@ Exceptions:
 
 Name: Limit photo image size
 
-Participating actor: Developer, Participant
+Participating actor: System Administrator, Participant
 
 Goal: Restrict the size of an image to be under 65536
 
@@ -78,7 +78,9 @@ Flow:
 
 4) Participant adds a photo to their mood event
 
-5) System stores the entry if valid (Photo is at or under the byte size limit)
+5) System validates the image (Photo is at or under the byte size limit)
+
+6) System stores the event if valid
 
 Exceptions:
 
