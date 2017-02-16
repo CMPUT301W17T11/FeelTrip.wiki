@@ -4,7 +4,7 @@ Name:	Add a new mood event
 
 Participating actor:	Participant  
 
-Goal:	Mood event is created and stored
+Goal:	Create a mood
 
 Trigger:	Participant choose the create mood option
 
@@ -14,17 +14,35 @@ Postcondition:	On success, record will be stored and shown in personal profile
 
 Flow:	
   
-1)	System open on main page showing mood records of participant and users followed  
+1)	System open the create mood page  
 
-2)	User click the add button  
+2)	User input details for mood  
 
-3)	System open the create mood page  
+3)	System stores the entry if valid (non-empty)  
 
-4)	User input details for mood  
-
-5)	System stores the entry if valid (non-empty)  
-
-6)	System go back to the main page  
+4)	System go back to the main page  
 
 Exceptions:	  
 
+###Use Case:	01.02.01 
+
+Name:	Include emotional states
+
+Participating actor:	Participant  
+
+Goal:	Add emotional state to mood event
+
+Trigger:	Participant choose the add emotional state option
+
+Precondition:	Participant already in create mood page and knows what emotional state to pick  
+
+Postcondition:	On success,the chosen emotional state will be stored in the mood event created
+
+Flow:	
+  
+1)	Participant choose emotional state menu
+
+2)      System show a list of emotional state
+
+3)      Participant choose one emotional state from the list
+Exceptions:	  
