@@ -62,11 +62,11 @@ Postcondition:	N/A
 
 Flow:	
   
-1)	Participant add filter to exclude their own mood events
+1)	Participant adds filter to exclude their own mood events
  
-2)      System remove all mood events created by the participant from the list
+2)      System removes all mood events created by the participant from the list
 
-3)      System update the list on the main screen
+3)      System updates the list on the main screen default in reverse chronological order
  
 Exceptions:	  
 
@@ -78,7 +78,7 @@ Participating actor:	Participant
 
 Goal:	View mood event posted by users that participant follows
 
-Trigger:	Participant choose the main screen
+Trigger:	Participant chooses the main screen
 
 Precondition:	Participant is following someone or posted a mood event
 
@@ -86,7 +86,9 @@ Postcondition:
 
 Flow:	
   
-1)	Participant scroll through the list of mood events
+1)	Participant chooses "most recent" filter option
+
+2)      System shows the list of mood events that occurred in the most recent week
  
 Exceptions:	  
 
