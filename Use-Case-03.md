@@ -18,7 +18,7 @@ Flow:
 
 2) System logs in on their unique profile
 
-3) System loads main screen, Participant can see moods they are following
+3) System loads main screen, Participant can see moods they are following and those they made
 
 4) Participant can navigate to their profile and see all mood events that are attributed to this username
 
