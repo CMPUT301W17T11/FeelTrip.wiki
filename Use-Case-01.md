@@ -73,29 +73,6 @@ Flow:
  
 Exceptions:	  
 
-###Use Case:	01.02.01 
-
-Name:	Include emotional states
-
-Participating actor:	Participant  
-
-Goal:	Add emotional state to mood event
-
-Trigger:	Participant choose the add emotional state option
-
-Precondition:	Participant already in create mood page and knows what emotional state to pick  
-
-Postcondition:	On success,the chosen emotional state will be stored in the mood event created
-
-Flow:	
-  
-1)	Participant choose emotional state menu
-
-2)      System show a list of emotional state
-
-3)      Participant choose one emotional state from the list
-Exceptions:	  
-
 ###Use Case:	01.04.01 
 
 Name:	View mood
