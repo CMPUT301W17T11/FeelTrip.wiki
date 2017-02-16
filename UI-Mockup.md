@@ -11,6 +11,8 @@ UI Mockup:
 
 ###Swipe left to delete
 ![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/ProfileScreenSwipe.png)
+###Tap Mood Event to edit
+![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/ProfileScreenEdit.png)
 
 ###Map Screen
 ![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/MapScreen.png)
