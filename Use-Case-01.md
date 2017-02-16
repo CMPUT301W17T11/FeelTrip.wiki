@@ -1,12 +1,12 @@
-Use Case:	01  
+###Use Case:	01.01.01  
 
-Name:	Post a new mood  
+Name:	Add a new mood event
 
 Participating actor:	Participant  
 
-Goal:	Person records a mood and information about an event that happened in their daily life  
+Goal:	Mood event is created and stored
 
-Trigger:	Participant choose to create a mood after an event that happened to them  
+Trigger:	Participant choose the create mood option
 
 Precondition:	Participant knows what to input, mood description, picture, location, social situation, emotional state  
 
