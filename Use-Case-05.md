@@ -1,6 +1,6 @@
 ###Use Case:	05.01.01  
 
-Name:	Follow another user
+Name:	Request another user to follow their mood event
 
 Participating actor:	Participant  
 
@@ -26,7 +26,7 @@ Exceptions:
 
 ###Use Case:	05.02.01 
 
-Name:	Accept follow request
+Name:	Grant another user permission to follow most recent mood event 
 
 Participating actor:	Participant  
 
@@ -48,7 +48,7 @@ Exceptions:
 
 ###Use Case:	05.03.01 
 
-Name:	View followed mood events
+Name:	View list of most recent mood events of followed users
 
 Participating actor:	Participant  
 
@@ -72,7 +72,7 @@ Exceptions:
 
 ###Use Case:	05.04.01 
 
-Name:	View mood
+Name:	Filter mood events to show only most recent week
 
 Participating actor:	Participant  
 
@@ -92,7 +92,7 @@ Exceptions:
 
 ###Use Case:	05.05.01 
 
-Name:	Emotional state filter
+Name:	Filter mood list to show only events following with a particular emotional state
 
 Participating actor:	Participant  
 
@@ -118,7 +118,7 @@ Exceptions:
 
 ###Use Case:	05.06.01 
 
-Name:	Word filter
+Name:	Filter mood following list to show mood events with given text keyword
 
 Participating actor:	Participant  
 
