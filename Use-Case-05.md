@@ -90,52 +90,50 @@ Flow:
  
 Exceptions:	  
 
-###Use Case:	01.05.01 
+###Use Case:	05.05.01 
 
-Name:	Edit mood
+Name:	Emotional state filter
 
 Participating actor:	Participant  
 
-Goal:	Edit a mood event created by the participant
+Goal:	Filter mood events by emotional state
 
-Trigger:	Participant tap on a mood event they want to edit
+Trigger:	Participant choose the main screen
 
-Precondition:	Participant is on the profile page
+Precondition:	There are mood events with the chosen emotional state
 
 Postcondition:	Mood event will be updated
 
 Flow:	
   
-1)	System load all the information to the create mood page
+1)	Participant choose emotional filter option
 
-2)      User modify the information
+2)      System show list of emotional state
 
-3)      System store the fields with the updated values
+3)      Participant choose one of the emotional state
+
+4)      System shows the list of mood events that satisfy the filter
  
 Exceptions:	  
 
-###Use Case:	01.06.01 
+###Use Case:	05.06.01 
 
-Name:	Delete mood
+Name:	Word filter
 
 Participating actor:	Participant  
 
-Goal:	Delete a mood event created by the participant
+Goal:	Filter mood events by keyword
 
-Trigger:	Participant swipe left on a mood event they want to delete
+Trigger:	Participant choose the main screen
 
-Precondition:	Participant is on the profile page
+Precondition:	There are mood events with the input keyword
 
-Postcondition:	Mood event will be deleted
+Postcondition:	Mood event will be updated
 
 Flow:	
   
-1)	System prompts for delete confirmation
+1)	Participant choose keyword filter option
 
-2)      User choose "confirm" to delete
-
-2)      User choose "cancel" to cancel
-
-3)      System concatenate list of mood events removing the deleted mood event
+2)      System shows the list of mood events that satisfy the filter
  
 Exceptions:	  
