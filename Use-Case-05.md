@@ -8,7 +8,7 @@ Goal:	Send a request to follow another user
 
 Trigger:	Participant open the side friend menu
 
-Precondition:	
+Precondition:	N/A
 
 Postcondition:	Follow request will be sent   
 
@@ -18,62 +18,59 @@ Flow:
 
 2)	System show all users that match the input name  
 
-3)	  
+3)	Participant select the exact user they want to follow  
 
-4)	 
+4)	System send follow request to the user 
 
 Exceptions:	  
 
-###Use Case:	01.02.01 
+###Use Case:	05.02.01 
 
-Name:	Include emotional states
+Name:	Accept follow request
 
 Participating actor:	Participant  
 
-Goal:	Add emotional state to mood event
+Goal:	Allow user to follow the participant
 
-Trigger:	Participant choose the add emotional state option
+Trigger:	Participant open the side friend menu
 
-Precondition:	Participant already in create mood page and knows what emotional state to pick  
+Precondition:	Participant have existing following request  
 
-Postcondition:	On success,the chosen emotional state will be stored in the mood event created
+Postcondition:	On success, participant will be followed by the corresponding user
 
 Flow:	
   
-1)	Participant choose emotional state menu
+1)	Participant grants a request to following their mood event
 
-2)      System show a list of emotional state
+2)      System allow user to follow participant 
 
-3)      Participant choose one emotional state from the list
 Exceptions:	  
 
-###Use Case:	01.03.01 
+###Use Case:	05.03.01 
 
-Name:	Show emoticons and color
+Name:	View followed mood events
 
 Participating actor:	Participant  
 
-Goal:	Add emoticon and corresponding color to the mood event
+Goal:	View mood events participant is following
 
-Trigger:	Participant choose a emotion option
+Trigger:	Participant is on main screen
 
-Precondition:	Participant is on the create mood page
+Precondition:	Participant is following some user
 
-Postcondition:	On success,corresponding emoticon and color will be added to the mood event
+Postcondition:	N/A
 
 Flow:	
   
-1)	Participant choose an emotion option
+1)	Participant add filter to exclude their own mood events
  
-2)      System references emoticon corresponding to the chosen emotion
+2)      System remove all mood events created by the participant from the list
 
-3)      System references color corresponding to the chosen emoticon
-
-4)      System add the emoticon and color to the mood event
+3)      System update the list on the main screen
  
 Exceptions:	  
 
-###Use Case:	01.04.01 
+###Use Case:	05.04.01 
 
 Name:	View mood
 
