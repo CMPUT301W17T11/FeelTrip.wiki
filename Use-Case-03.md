@@ -2,26 +2,24 @@
 
 Name: Unique username
 
-Participating actor: Developer, Participant
+Participating actor: Participant
 
-Goal: Restrict the size of an image to be under 65536
+Goal: Have a unique username for the user
 
-Trigger: Participant chooses to add a photo to the mood event
+Trigger: Participant "logs in" to the app with a unique username
 
-Precondition: Participant either creates or edits a mood event and chooses to add a photo
+Precondition: Participant chooses a unique username for themselves to sign into the application as
 
-Postcondition: Event mood has an image displayed for their mood if under or at the limit
+Postcondition: Participant is on a unique profile
 
 Flow:
 
-1) System open on main page showing mood records of participant and users followed
+1) System open on log-in page and asks for a username from the Participant
 
-2) Participant navigates to their profile page
+2) System logs in on their unique profile
 
-3) Participant either creates a new event mood, or chooses to edit an existing event mood
+3) System loads main screen, Participant can see moods they are following
 
-4) Participant adds a photo to their mood event
-
-5) System stores the entry if valid (Photo is at or under the byte size limit
+4) Participant can navigate to their profile and see all mood events that are attributed to this username
 
 Exceptions:
