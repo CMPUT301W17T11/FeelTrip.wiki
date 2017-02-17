@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/Release%20Planning.png)
