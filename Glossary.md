@@ -3,7 +3,7 @@
 # Glossary of Terms Used By FeelTrip WIP
 
 ### FeelTrip
-FeelTrip is the title of our app. It is an Android application made for CMPUT 301 that allows users to create, edit, view, delete, send, and approve expense claims. 
+FeelTrip is the title of our app. It is an Android application made for CMPUT 301 that allows its users to create posts outlining their mood, and see all other moods within a 5km distance from other users <br>
 
 ###Participant: 
 Current person using the app <br>
