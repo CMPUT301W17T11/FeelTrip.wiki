@@ -9,13 +9,22 @@ FeelTrip is the title of our app. It is an Android application made for CMPUT 30
 Current person using the app <br>
 
 ###User: 
-People followed by Participants <br>
+People followed by Participants, shares all of the same privileges that a Participant has <br>
+
+###Field:  
+All possible textboxes and options that a user/participant can interact with, some being mandatory and others optional <br>
 
 ###Mood event: 
 A mood record inserted by a user/participant <br>
 
 ###Location: 
 The current geographical location of the person using the app <br>
+
+###Social Situation: 
+The current social setting of the person using the app: i.e, with a group of people, alone, with one other person, etc. <br>
+
+###Emotional State: 
+The current emotions the user/participant feels, including anger, confusion, disgust, fear, happiness, sadness, shame, and surprise <br>
 
 ###Use Case:
 A specific outcome of the person using the app, dependent on the actions the person makes <br>
@@ -29,3 +38,8 @@ The underlying purpose and intended outcome from a person's specific actions wit
 ###Trigger (Use Case): 
 The specific actions the app checks whether the person using the app makes before activating a Use Case <br>
 
+###Precondition (Use Case): 
+Additional factors that must be true for a Use Case to occur, taken into account on top of the Trigger <br>
+
+###Postcondition (Use Case): 
+The changes directly made to the user/participants interface after the running of a Use Case <br>
