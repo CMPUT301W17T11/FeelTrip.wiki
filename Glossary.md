@@ -43,3 +43,5 @@ Additional factors that must be true for a Use Case to occur, taken into account
 
 ###Postcondition (Use Case): 
 The changes directly made to the user/participants interface after the running of a Use Case <br>
+
+##This project is licensed under the terms of the MIT license.
