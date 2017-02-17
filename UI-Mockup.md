@@ -2,6 +2,8 @@ UI Mockup:
 
 ##USE CASE 01.01.01
 ![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/UseCase1.png)
+[Click to enlarge](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/UseCase1.png)
 
 ##GENERAL USECASE
 ![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/GernalCase.png)
+[Click to enlarge](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/GernalCase.png)
