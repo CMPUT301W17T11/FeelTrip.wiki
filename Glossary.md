@@ -15,13 +15,17 @@ People followed by Participants <br>
 A mood record inserted by a user/participant <br>
 
 ###Location: 
-The current geographical location the user is using the app <br>
+The current geographical location of the person using the app <br>
 
 ###Use Case:
- <br>
+A specific outcome of the person using the app, dependent on the actions the person makes <br>
+
+###Participating Actor (Use Case): 
+The people that are affected by the Use Case <br>
 
 ###Goal (Use Case): 
-The underlying purpose and intended outcome from a user's specific actions with the app <br>
+The underlying purpose and intended outcome from a person's specific actions with the app <br>
 
 ###Trigger (Use Case): 
-The specific actions the app checks whether the user makes before activating a Use Case <br>
+The specific actions the app checks whether the person using the app makes before activating a Use Case <br>
+
