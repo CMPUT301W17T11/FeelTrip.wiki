@@ -16,4 +16,4 @@ UI Mockup:
 ![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/MapScreen.png)
 
 ##CREATE NEW POST LAYOUT DETAILED
-![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/NewPostScreen.png)
+![](https://github.com/CMPUT301W17T11/FeelTrip/blob/f8fc73b59c9b48a5940b268d560a01c30031ae79/doc/Images/NewPostScreen.png)
