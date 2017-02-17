@@ -13,3 +13,15 @@ People followed by Participants <br>
 
 ###Mood event: 
 A mood record inserted by a user/participant <br>
+
+###Location: 
+The current geographical location the user is using the app <br>
+
+###Use Case:
+ <br>
+
+###Goal (Use Case): 
+The underlying purpose and intended outcome from a user's specific actions with the app <br>
+
+###Trigger (Use Case): 
+The specific actions the app checks whether the user makes before activating a Use Case <br>
