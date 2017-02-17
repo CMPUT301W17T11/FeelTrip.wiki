@@ -22,3 +22,7 @@ UI Mockup:
 
 ###Individual Post View
 ![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/PostView.png)
+
+![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/GeneralMockup.png)
+
+![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/Images/UseCase1.png)
