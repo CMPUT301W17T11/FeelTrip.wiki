@@ -4,7 +4,7 @@
 FeelTrip is the title of our app. It is an Android application made for CMPUT 301 that allows its users to create posts outlining their mood, and see all other moods within a 5km distance from other users <br>
 
 ###Participant: 
-Current person using the app <br>
+Current person using the app, has access to the ability to create a new mood event, and can check for other mood events from other participants within a 5km radius of their current geographical position  <br>
 
 ###User: 
 People followed by Participants, shares all of the same privileges that a Participant has <br>
