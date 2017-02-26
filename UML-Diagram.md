@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/UML_v1.2.png)
