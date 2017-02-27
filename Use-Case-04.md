@@ -21,6 +21,7 @@ Flow:
 3) System shows the mood events of the participant, default loaded to be in reverse chronological order of date and time
 
 Exceptions:
+  If the participant has no mood events, the profile page will be blank
 
 ###US 04.02.01
 
@@ -48,6 +49,7 @@ Flow:
 5) System update the screen to show the filtered results
 
 Exceptions:
+  If the participant has no mood events, then nothing will be shown
 
 ###US 04.03.01
 
@@ -76,6 +78,7 @@ Flow:
 5) System updates screen to show the mood events that match the filter
 
 Exceptions:
+  If the participant has no mood events that match the filter then nothing will be shown
 
 ###US 04.04.01
 
@@ -104,3 +107,4 @@ Flow:
 5) System updates the screen to show only mood events filtered by the words entered by the user
 
 Exceptions:
+  If the participant has no mood events that match the filter then nothing will be shown
