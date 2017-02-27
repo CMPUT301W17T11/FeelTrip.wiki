@@ -24,6 +24,7 @@ Flow:
 
 Exceptions:	  
   If the User has no mood events then the participant can not follow   
+  If not connected to the internet, will not be able to request following
 
 ###Use Case:	05.02.01 
 
@@ -46,6 +47,7 @@ Flow:
 2)      System allow user to follow participant 
 
 Exceptions:	  
+  If not connected to the internet, will not be able to grant following
 
 ###Use Case:	05.03.01 
 
@@ -71,6 +73,7 @@ Flow:
  
 Exceptions:	  
   If the participant has no mood events that match the filter then nothing will be shown
+  If not connected to the internet no events can be retrieved
 
 ###Use Case:	05.04.01 
 
@@ -94,6 +97,7 @@ Flow:
  
 Exceptions:	  
   If the participant has no mood events that match the filter then nothing will be shown
+  If not connected to the internet no events can be retrieved
 
 ###Use Case:	05.05.01 
 
@@ -121,6 +125,7 @@ Flow:
  
 Exceptions:	  
   If the participant has no mood events that match the filter then nothing will be shown
+  If not connected to the internet no events can be retrieved
 
 ###Use Case:	05.06.01 
 
@@ -144,3 +149,4 @@ Flow:
  
 Exceptions:	  
   If the participant has no mood events that match the filter then nothing will be shown
+  If not connected to the internet no events can be retrieved
