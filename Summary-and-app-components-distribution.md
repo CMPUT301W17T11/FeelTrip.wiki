@@ -1,11 +1,45 @@
-### [Main Activity]
-Word Search, drop down menu for filter, show filter choice, go to map view <br>
-Create post <br>
-View post that you followed (most recent ones coming first) <br>
-Delete (swipe)  <br>
-->slide to right menu:
-* Search for people
-* Follow, grant permission
+
+### [Main Activity, Menu]
+<table >
+  <tr>
+    <th> Description</th>
+    <th> Remarks</th>
+  </tr>
+  
+
+  <tr>
+    <td>Search </td>
+     <td> <ul>
+             <li>Word Search</li>
+             <li>drop down menu for filter</li>
+             <li>show filter choice</li>
+             
+          </ul> 
+    </td>
+  </tr>
+   <tr>
+    <td>Map view button </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> Friend menu </td>
+     <td> <ul>
+             <li>Search for people</li>
+             <li>Follow, grant permission</li>
+             
+          </ul> 
+    </td>
+  </tr>
+ <tr>
+    <td>Create post </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>View post that you followed </td>
+    <td>most recent ones coming first</td>
+  </tr>
+  
+</table>
 
 ### [Post a mood]
 <table >
@@ -56,9 +90,48 @@ Delete (swipe)  <br>
 </table>
 
 ### [View myself]
-Word Search, drop down menu for filter, show filter choice, go to map view <br>
-Edit (tap) <br>
-Delete (swipe) <br>
+<table >
+  <tr>
+    <th> Description</th>
+    <th> Remarks</th>
+  </tr>
+  
+
+  <tr>
+    <td>Search </td>
+     <td> <ul>
+             <li>Word Search</li>
+             <li>drop down menu for filter</li>
+             <li>show filter choice</li>
+             
+          </ul> 
+    </td>
+  </tr>
+   <tr>
+    <td>Map view button </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td> Friend menu </td>
+     <td> <ul>
+             <li>Search for people</li>
+             <li>Follow, grant permission</li>
+             
+          </ul> 
+    </td>
+  </tr>
+  <tr>
+    <td>Edit </td>
+    <td>tap on record</td>
+  </tr>
+  
+  <tr>
+    <td>Delete </td>
+    <td>Swipe from right to left</td>
+  </tr>
+
+  
+</table>
 
 
 ### [Login]
