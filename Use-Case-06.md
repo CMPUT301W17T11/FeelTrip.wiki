@@ -49,6 +49,7 @@ Flow:
 3) System shows the mood events (with their emotional states) of the participant that has a location attached to them. Mood events will be coloured according to their emotional states
 
 Exceptions:
+  If the mood event does not have a location attached then it will not be shown
 
 ###US 06.03.01
 
@@ -75,6 +76,7 @@ Flow:
 4) System updates the map to show all valid mood events that match the filter
 
 Exceptions:
+  If the mood event does not have a location attached then it will not be shown
 
 ###US 06.04.01
 
@@ -101,3 +103,4 @@ Flow:
 4) System updates the map to show all valid mood events that match the filter
 
 Exceptions:
+  If the mood event does not have a location attached then it will not be shown
