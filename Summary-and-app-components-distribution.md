@@ -168,7 +168,7 @@
 </table>
 
 remarks: <br>
-//offline behavior: synchronized once I get connectivity <br>
+//offline behavior: synchronized once I get connectivity
 * add
 * edit
 * delete 
