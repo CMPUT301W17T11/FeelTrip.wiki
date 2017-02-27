@@ -23,6 +23,7 @@ Flow:
 4)	System send follow request to the user 
 
 Exceptions:	  
+  If the User has no mood events then the participant can not follow   
 
 ###Use Case:	05.02.01 
 
@@ -69,6 +70,7 @@ Flow:
 3)      System updates the list on the main screen default in reverse chronological order
  
 Exceptions:	  
+  If the participant has no mood events that match the filter then nothing will be shown
 
 ###Use Case:	05.04.01 
 
@@ -91,6 +93,7 @@ Flow:
 2)      System shows the list of mood events that occurred in the most recent week
  
 Exceptions:	  
+  If the participant has no mood events that match the filter then nothing will be shown
 
 ###Use Case:	05.05.01 
 
@@ -117,6 +120,7 @@ Flow:
 4)      System shows the list of mood events that satisfy the filter
  
 Exceptions:	  
+  If the participant has no mood events that match the filter then nothing will be shown
 
 ###Use Case:	05.06.01 
 
@@ -139,3 +143,4 @@ Flow:
 2)      System shows the list of mood events that satisfy the filter
  
 Exceptions:	  
+  If the participant has no mood events that match the filter then nothing will be shown
