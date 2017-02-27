@@ -5,7 +5,6 @@
     <th> Description</th>
     <th> Remarks</th>
   </tr>
-  
 
   <tr>
     <td>Search </td>
@@ -135,14 +134,38 @@
 
 
 ### [Login]
-Create account, unique username <br>
-Login<br>
+<table >
+  <tr>
+    <th> Description</th>
+    <th> Remarks</th>
+  </tr>
+  
+  <tr>
+    <td>Create account/login </td>
+    <td>unique username </td>
+  </tr>
+</table>
 
 
 ### [Map View]
-displays mood events (with geolocation information) on map
-* within 5km
-* filtered moods
+<table >
+  <tr>
+    <th> Description</th>
+    <th> Remarks</th>
+  </tr>
+  
+  <tr>
+    <td> displays mood events on map</td>
+     <td> with geolocation information<ul>
+             <li>within 5km</li>
+             <li>filtered moods</li>
+             
+          </ul> 
+    </td>
+  </tr>
+
+  
+</table>
 
 remarks: <br>
 //offline behavior: synchronized once I get connectivity <br>
