@@ -112,7 +112,8 @@ Flow:
 
 3)      System store the fields with the updated values
  
-Exceptions:	  
+Exceptions:
+  If the change is not valid, the system will not accept the change
 
 ###Use Case:	01.06.01 
 
