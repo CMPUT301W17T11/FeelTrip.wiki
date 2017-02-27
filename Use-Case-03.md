@@ -23,3 +23,4 @@ Flow:
 4) Participant can navigate to their profile and see all mood events that are attributed to this username
 
 Exceptions:
+  If the username is not taken, system will open a new blank profile for that username
