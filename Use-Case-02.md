@@ -25,6 +25,7 @@ Flow:
 5) System stores the entry if valid
 
 Exceptions:
+  If invalid then the system will not accept the entry/change
 
 ###US 02.02.01
 
@@ -53,6 +54,7 @@ Flow:
 5) System stores the entry if valid
 
 Exceptions:
+  If the photo is too big of a size then the system will not store it
 
 ###US 02.03.01
 
@@ -83,6 +85,7 @@ Flow:
 6) System stores the event if valid
 
 Exceptions:
+  If the photo is too large then the system will not accept it
 
 ###US 02.04.01
 
