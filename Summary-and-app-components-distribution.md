@@ -10,9 +10,8 @@
     <td>Search </td>
      <td> <ul>
              <li>Word Search</li>
-             <li>drop down menu for filter</li>
+             <li>drop down menu for filter (most recent, emotional state, keyword)</li>
              <li>show filter choice</li>
-             
           </ul> 
     </td>
   </tr>
@@ -25,7 +24,6 @@
      <td> <ul>
              <li>Search for people</li>
              <li>Follow, grant permission</li>
-             
           </ul> 
     </td>
   </tr>
@@ -37,7 +35,6 @@
     <td>View post that you followed </td>
     <td>most recent ones coming first</td>
   </tr>
-  
 </table>
 
 ### [Post a mood]
@@ -101,8 +98,7 @@
      <td> <ul>
              <li>Word Search</li>
              <li>drop down menu for filter</li>
-             <li>show filter choice</li>
-             
+             <li>show filter choice</li>  
           </ul> 
     </td>
   </tr>
@@ -114,8 +110,7 @@
     <td> Friend menu </td>
      <td> <ul>
              <li>Search for people</li>
-             <li>Follow, grant permission</li>
-             
+             <li>Follow, grant permission</li>   
           </ul> 
     </td>
   </tr>
@@ -159,7 +154,6 @@
      <td> with geolocation information<ul>
              <li>within 5km</li>
              <li>filtered moods</li>
-             
           </ul> 
     </td>
   </tr>
