@@ -14,7 +14,7 @@ Info Window on map:
 15-March 2017
 
 http://stackoverflow.com/questions/15090148/custom-info-window-adapter-with-custom-data-in-map-v2
-
+http://stackoverflow.com/questions/19353255/how-to-put-google-maps-v2-on-a-fragment-using-viewpager
 
 GPS Location:
 
