@@ -1,1 +1,1 @@
-Custom themes for the UI of our app
+Implementation of a theme engine in which the user can enable or disable a custom skin on top of the default UI. The skin would change all emoticons and pictures into a different one. After the transition has been completed. The user may change between the two or three available skins at will. Each skin will be unique and may contain animations
