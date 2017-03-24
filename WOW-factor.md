@@ -1,1 +1,3 @@
 Implementation of a theme engine in which the user can enable or disable a custom skin on top of the default UI. The skin would change all emoticons and pictures into a different one. After the transition has been completed. The user may change between the two or three available skins at will. Each skin will be unique and may contain animations
+
+On top of this, we implement a "public" post mode, and a "private" post mode. The user will have the ability to filter their feed according to these modes: Either they can see all public posts along with the private posts from people they follow, or they can block out public posts from people they don't follow and only see the posts from people they follow (that includes both the folowee's private and public posts)
