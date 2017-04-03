@@ -1,6 +1,21 @@
 Welcome to the FeelTrip wiki!
 
 ## References: 
+
+Main Navigation Bar UI:
+
+April 1 2017
+
+https://github.com/Batterii/Minor
+
+
+Color Picker UI:
+
+March 30 2017
+
+https://github.com/LarsWerkman/HoloColorPicker
+
+
 Swipe to delete UI:
 
 March 29 2017
