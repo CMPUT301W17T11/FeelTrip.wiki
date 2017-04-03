@@ -30,6 +30,8 @@ https://developers.google.com/maps/documentation/android-api/
 
 https://github.com/googlemaps/android-samples
 
+move MyLocationButton
+http://stackoverflow.com/questions/36785542/how-to-change-the-position-of-my-location-button-in-google-maps-using-android-st
 
 Info Window on map:
 
