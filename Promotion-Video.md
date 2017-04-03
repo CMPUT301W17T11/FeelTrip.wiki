@@ -1,1 +1,1 @@
-### [Click me to view our promotion video](youtube.com)
+### [Click me to view our promotion video](https://youtu.be/Yo6Uv4B39sM)
