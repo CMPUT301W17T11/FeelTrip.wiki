@@ -73,5 +73,6 @@ https://developer.android.com/training/permissions/requesting.html
 
 
 Listen for a network event:
+
 http://stackoverflow.com/questions/1783117/network-listener-android
 Date: 2017-03-25
