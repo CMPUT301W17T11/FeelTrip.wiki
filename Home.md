@@ -5,6 +5,7 @@ Welcome to the FeelTrip wiki!
 Map:
  
 8-March 2017
+
 https://developers.google.com/maps/documentation/android-api/
 https://github.com/googlemaps/android-samples
 
