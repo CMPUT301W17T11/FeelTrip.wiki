@@ -1,4 +1,4 @@
-![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/UML_v1.2.png)
+![](https://github.com/CMPUT301W17T11/FeelTrip/blob/master/doc/FeelTripUML2.1.png)
 
 The search class, navbar, and sidemenu will be on all three main screens: The map, profile, and main. This search is only to filter mood events by the specified filters, whether they be typed keywords, or selected from the list. 
 
