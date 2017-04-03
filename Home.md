@@ -8,6 +8,7 @@ March 29 2017
 http://abhiandroid.com/ui/scrollview
 https://github.com/daimajia/AndroidSwipeLayout
 
+
 Main Screen UI: 
 
 March 25 2017
@@ -15,12 +16,14 @@ March 25 2017
 https://s-media-cache-ak0.pinimg.com/736x/59/ed/c1/59edc1c28bf0d386f1aac7af1a07e52d.jpg
 https://androidician.wordpress.com/2014/09/24/android-custom-toggle-button-example-ios-like-toggle-buttons/
 
+
 Login UI:
 
 March 22 2017
 
 http://www.viralandroid.com/2016/02/android-material-design-login-form-xml-ui-design.html
 http://grahamtodman.co.uk/blog/wp-content/uploads/2013/10/SCHEDULE-Styleguide-GT-Design-JGM-20130824.png
+
 
 Map:
  
@@ -30,8 +33,10 @@ https://developers.google.com/maps/documentation/android-api/
 
 https://github.com/googlemaps/android-samples
 
+
 move MyLocationButton
 http://stackoverflow.com/questions/36785542/how-to-change-the-position-of-my-location-button-in-google-maps-using-android-st
+
 
 Info Window on map:
 
